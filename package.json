@@ -23,8 +23,8 @@
     "tailwindcss": "^4.2.2"
   },
   "scripts": {
-    "dev": "vite",
-    "build": "tsc && vite build",
+    "dev": "node init && vite",
+    "build": "node init && tsc && vite build",
     "preview": "vite preview"
   },
   "devDependencies": {
